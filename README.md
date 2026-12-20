@@ -1,8 +1,8 @@
 
 <!-- 🌙 DARK MODE BANNER -->
 ![Yasmin - Dark](https://capsule-render.vercel.app/api?type=waving&color=0:17131D,30:51445F,65:E52C4B,100:F09A27&height=230&section=header&text=YASMIN&fontSize=65&fontColor=F4EEE7&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20RAG&descAlignY=62&descSize=17#gh-dark-mode-only)
-<!-- 
-<!-- ☀️ LIGHT MODE BANNER -->
+
+<!-- ☀️ LIGHT MODE BANNER 
 ![Yasmin - Light](https://capsule-render.vercel.app/api?type=waving&color=0:F4EEE7,30:A99AB8,65:E52C4B,100:F09A27&height=230&section=header&text=YASMIN&fontSize=65&fontColor=34283E&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20RAG&descAlignY=62&descSize=17#gh-light-mode-only) -->
 
 # hello, internet! 🐈‍⬛
