@@ -1,8 +1,8 @@
 <!-- 🌙 DARK MODE BANNER -->
 ![Yasmin - Dark](https://capsule-render.vercel.app/api?type=waving&color=0:17131D,30:51445F,65:E52C4B,100:F09A27&height=230&section=header&text=YASMIN&fontSize=65&fontColor=F4EEE7&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20RAG&descAlignY=62&descSize=17#gh-dark-mode-only)
 
-<!-- ☀️ LIGHT MODE BANNER -->
-![Yasmin - Light](https://capsule-render.vercel.app/api?type=waving&color=0:F4EEE7,30:A99AB8,65:E52C4B,100:F09A27&height=230&section=header&text=YASMIN&fontSize=65&fontColor=34283E&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20RAG&descAlignY=62&descSize=17#gh-light-mode-only)
+<!-- ☀️ LIGHT MODE BANNER 
+![Yasmin - Light](https://capsule-render.vercel.app/api?type=waving&color=0:F4EEE7,30:A99AB8,65:E52C4B,100:F09A27&height=230&section=header&text=YASMIN&fontSize=65&fontColor=34283E&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20RAG&descAlignY=62&descSize=17#gh-light-mode-only) -->
 
 # hello, internet! 🐈‍⬛
 
@@ -75,12 +75,12 @@ A RAG-based system that indexes video and podcast transcripts, allowing users to
 ---
 
 ![GitHub Stats](https://capsule-render.vercel.app/api?type=rect&color=A99AB8&height=55&text=GITHUB%20STATISTICS&fontColor=34283E&fontSize=22)
-
-![Dark Stats](https://github-readme-stats.vercel.app/api?username=yaaxsso&show_icons=true&hide_border=true&bg_color=17131D&title_color=E7D9EF&text_color=A99AB8&icon_color=E52C4B#gh-dark-mode-only)
+<!-- 
+![Dark Stats](https://github-readme-stats.vercel.app/api?username=yaaxsso&show_icons=true&hide_border=true&bg_color=17131D&title_color=E7D9EF&text_color=A99AB8&icon_color=E52C4B#gh-dark-mode-only) -->
 
 ![Light Stats](https://github-readme-stats.vercel.app/api?username=yaaxsso&show_icons=true&hide_border=true&bg_color=F4EEE7&title_color=51445F&text_color=51445F&icon_color=E52C4B#gh-light-mode-only)
-
-![Dark Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yaaxsso&layout=compact&hide_border=true&bg_color=17131D&title_color=E7D9EF&text_color=A99AB8#gh-dark-mode-only)
+<!-- 
+![Dark Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yaaxsso&layout=compact&hide_border=true&bg_color=17131D&title_color=E7D9EF&text_color=A99AB8#gh-dark-mode-only) -->
 
 ![Light Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yaaxsso&layout=compact&hide_border=true&bg_color=F4EEE7&title_color=51445F&text_color=51445F#gh-light-mode-only)
 
@@ -105,5 +105,5 @@ Thanks for stopping by! 💜
 *Stay curious. Keep creating. Make something interesting.*
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:17131D,50:51445F,100:E52C4B&height=120&section=footer#gh-dark-mode-only)
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F4EEE7,50:A99AB8,100:E52C4B&height=120&section=footer#gh-light-mode-only)
+<!-- 
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F4EEE7,50:A99AB8,100:E52C4B&height=120&section=footer#gh-light-mode-only) -->
